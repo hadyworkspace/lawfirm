@@ -46,10 +46,11 @@ function delConfirm(msg, fn){ if(confirm(msg)) fn(); }
 
 /* الوضع الليلي */
 function applyTheme(t){
-  if(t) document.documentElement.dataset.theme = t; else delete document.documentElement.dataset.theme;
-  try{ localStorage.setItem('lawfirm_theme', t||''); }catch(e){}
+  var mode = (t==='light') ? 'light' : 'dark';
+  document.documentElement.dataset.theme = mode;
+  try{ localStorage.setItem('lawfirm_theme', mode); }catch(e){}
 }
-function toggleTheme(){ applyTheme(document.documentElement.dataset.theme==='dark' ? '' : 'dark'); }
+function toggleTheme(){ applyTheme(document.documentElement.dataset.theme==='light' ? 'dark' : 'light'); }
 
 /* روابط الاتصال والواتساب */
 function normPhone(p){
