@@ -31,7 +31,7 @@ body{font-family:'Tajawal',sans-serif;background:var(--bg);color:var(--ink);padd
 .brand{display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
 .logo{display:flex;align-items:center}
 .logo img{height:72px;width:auto;filter:drop-shadow(0 2px 4px rgba(0,0,0,.4))}
-#themeBtn{position:absolute;top:14px;inset-inline-start:12px;z-index:2;width:40px;height:40px;border-radius:14px;background:rgba(255,255,255,.14);border:1px solid rgba(205,174,117,.40);display:flex;align-items:center;justify-content:center;color:var(--gold2)}
+#themeBtn{position:absolute;top:14px;inset-inline-start:12px;z-index:2;width:40px;height:40px;border-radius:14px;background:rgba(255,255,255,.14);border:1px solid rgba(205,174,117,.40);display:flex;align-items:center;justify-content:center;color:var(--gold2);padding:0}
 #themeBtn svg{width:20px;height:20px}
 #themeBtn .sun{display:none}
 :root[data-theme="dark"] #themeBtn .moon{display:none}
